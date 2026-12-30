@@ -83,7 +83,7 @@ This tool aggregates public SEC EDGAR filing metadata for research, fundraising 
 {
   "mcpServers": {
     "apify": {
-      "url": "https://mcp.apify.com/?actors=straightforward_quicklime_xfp/sec-form-d-leads",
+      "url": "https://mcp.apify.com/?actors=regintel/sec-form-d-leads",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_TOKEN"
       }
@@ -96,8 +96,8 @@ This tool aggregates public SEC EDGAR filing metadata for research, fundraising 
 
 | Actor | Best For | Primary Price |
 | :--- | :--- | :--- |
-| [B2B Entity & Counterparty Intelligence](https://apify.com/straightforward_quicklime_xfp/b2b-entity-intel) | GLEIF LEI + SEC EDGAR + USAspending + OpenFDA KYB dossier | `$0.025` / entity |
-| [Global Sanctions Screener](https://apify.com/straightforward_quicklime_xfp/global-sanctions-screener) | OFAC SDN, Non-SDN, UN & UK FCDO watchlist screening | `$0.015` / check |
-| [US Bank Risk & Failure Intelligence](https://apify.com/straightforward_quicklime_xfp/us-bank-risk-intel) | FDIC BankFind financials, failures, GLEIF & SEC holding-co checks | `$0.02` / bank |
-| [EU, UK & US Public Tenders & Federal Contracts](https://apify.com/straightforward_quicklime_xfp/eu-us-tender-intel) | EU TED v3, UK OCDS 1.1 & US federal procurement search | `$0.005` / record |
-| [SEC Form D Fundraising & Form 4 Insider Leads](https://apify.com/straightforward_quicklime_xfp/sec-form-d-leads) | Live private-placement fundraising & insider transaction leads | `$0.01` / lead |
+| [B2B Entity & Counterparty Intelligence](https://apify.com/regintel/b2b-entity-intel) | GLEIF LEI + SEC EDGAR + USAspending + OpenFDA KYB dossier | `$0.025` / entity |
+| [Global Sanctions Screener](https://apify.com/regintel/global-sanctions-screener) | OFAC SDN, Non-SDN, UN & UK FCDO watchlist screening | `$0.015` / check |
+| [US Bank Risk & Failure Intelligence](https://apify.com/regintel/us-bank-risk-intel) | FDIC BankFind financials, failures, GLEIF & SEC holding-co checks | `$0.02` / bank |
+| [EU, UK & US Public Tenders & Federal Contracts](https://apify.com/regintel/eu-us-tender-intel) | EU TED v3, UK OCDS 1.1 & US federal procurement search | `$0.005` / record |
+| [SEC Form D Fundraising & Form 4 Insider Leads](https://apify.com/regintel/sec-form-d-leads) | Live private-placement fundraising & insider transaction leads | `$0.01` / lead |
