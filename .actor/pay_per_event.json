@@ -1,0 +1,15 @@
+{
+  "apify-actor-start": {
+    "eventTitle": "Actor Start",
+    "eventDescription": "Charged once per run start (minimum 1 event per GB of memory, default 0.25-0.5 GB).",
+    "isOneTimeEvent": true,
+    "eventPriceUsd": 0.00005
+  },
+  "filing-lead": {
+    "eventTitle": "Verified SEC Filing Lead",
+    "eventDescription": "Charged per normalized and deduplicated SEC Form D, D/A, or Form 4 lead written to the dataset. Zero lead fee on empty searches or source errors.",
+    "isOneTimeEvent": false,
+    "isPrimaryEvent": true,
+    "eventPriceUsd": 0.01
+  }
+}

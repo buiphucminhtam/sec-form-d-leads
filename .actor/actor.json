@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "sec-form-d-leads",
+  "title": "SEC Form D Fundraising & Form 4 Insider Leads (EDGAR EFTS)",
+  "description": "Fetch live SEC Form D / D/A private placement fundraising filings and Form 4 insider filings via official SEC EDGAR EFTS search in one normalized API or MCP call. Zero lead fee on empty searches or source errors.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 512,
+  "usesStandbyMode": false,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

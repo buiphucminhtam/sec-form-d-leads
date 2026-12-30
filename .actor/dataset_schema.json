@@ -1,0 +1,63 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "form": { "type": "string" },
+      "accessionNumber": { "type": "string" },
+      "fileNumber": { "type": ["string", "null"] },
+      "cik": { "type": "string" },
+      "entityName": { "type": "string" },
+      "issuerName": { "type": ["string", "null"] },
+      "reportingOwnerName": { "type": ["string", "null"] },
+      "ticker": { "type": ["string", "null"] },
+      "fileDate": { "type": ["string", "null"] },
+      "periodEnding": { "type": ["string", "null"] },
+      "businessLocation": { "type": ["string", "null"] },
+      "businessState": { "type": ["string", "null"] },
+      "incorporationState": { "type": ["string", "null"] },
+      "items": { "type": "array", "items": { "type": "string" } },
+      "sicCodes": { "type": "array", "items": { "type": "string" } },
+      "filingUrl": { "type": "string" },
+      "edgarIndexUrl": { "type": "string" },
+      "fetchedAt": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "SEC Filing Leads Overview",
+      "transformation": {
+        "fields": [
+          "form",
+          "fileDate",
+          "entityName",
+          "ticker",
+          "reportingOwnerName",
+          "cik",
+          "businessLocation",
+          "items",
+          "accessionNumber",
+          "filingUrl",
+          "edgarIndexUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "form": { "label": "Form", "format": "text" },
+          "fileDate": { "label": "Filed Date", "format": "text" },
+          "entityName": { "label": "Entity / Issuer", "format": "text" },
+          "ticker": { "label": "Ticker", "format": "text" },
+          "reportingOwnerName": { "label": "Reporting Insider", "format": "text" },
+          "cik": { "label": "CIK", "format": "text" },
+          "businessLocation": { "label": "Location", "format": "text" },
+          "items": { "label": "Exemptions / Items", "format": "array" },
+          "accessionNumber": { "label": "Accession No.", "format": "text" },
+          "filingUrl": { "label": "Filing (Rendered)", "format": "link" },
+          "edgarIndexUrl": { "label": "EDGAR Index", "format": "link" }
+        }
+      }
+    }
+  }
+}

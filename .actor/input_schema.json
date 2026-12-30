@@ -1,0 +1,58 @@
+{
+  "title": "SEC Form D & Form 4 Filing Leads Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Search Keywords",
+      "type": "array",
+      "description": "Optional keywords to filter SEC filing text (e.g. \"AI\", \"software\"). Leave empty to fetch the most recent filings.",
+      "editor": "stringList",
+      "prefill": [
+        "AI",
+        "software"
+      ],
+      "default": []
+    },
+    "forms": {
+      "title": "SEC Form Types",
+      "type": "array",
+      "description": "Select which SEC filing forms to return: D (private placement notice), D/A (Form D amendment), or 4 (insider transaction report).",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "D",
+          "D/A",
+          "4"
+        ]
+      },
+      "default": [
+        "D",
+        "D/A"
+      ]
+    },
+    "daysBack": {
+      "title": "Lookback Window (Days)",
+      "type": "integer",
+      "description": "How many calendar days back to search for SEC filing dates (1-365).",
+      "minimum": 1,
+      "maximum": 365,
+      "default": 14
+    },
+    "maxResults": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum deduplicated filing leads to return (1-100). Free-plan runs cap at 20 leads.",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 20
+    },
+    "userAgent": {
+      "title": "Custom SEC User-Agent (Optional)",
+      "type": "string",
+      "description": "Optional override for the HTTP User-Agent header sent to SEC EDGAR Fair-Access endpoints (recommended format: AppName/1.0 with a contact address or site). Leave empty to use the built-in default.",
+      "editor": "textfield"
+    }
+  }
+}
